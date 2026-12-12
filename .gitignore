@@ -61,3 +61,4 @@ firebase_crashlytics.log
 .DS_Store
 config.bat
 node_modules
+.vscode/
